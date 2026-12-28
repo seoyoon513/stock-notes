@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>이서윤 | 자기소개</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 15% 18%, rgba(255, 183, 197, 0.55), transparent 45%),
+        radial-gradient(circle at 85% 12%, rgba(168, 216, 190, 0.65), transparent 45%),
+        radial-gradient(circle at 50% 112%, rgba(255, 224, 130, 0.6), transparent 55%),
+        linear-gradient(160deg, #fff6e8 0%, #eaf4e6 55%, #dfeef2 100%);
+      background-attachment: fixed;
+      color: #2b2b24;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+                   "Malgun Gothic", "Noto Sans KR", sans-serif;
+      line-height: 1.5;
+    }
+
+    main {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: clamp(32px, 5vw, 72px) clamp(24px, 5vw, 64px);
+      background: #fffdf7;
+      border: 3px solid #ffffff;
+      border-radius: 40px;
+      box-shadow: 0 24px 60px rgba(96, 110, 80, 0.18);
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      column-gap: clamp(12px, 2vw, 24px);
+      row-gap: clamp(24px, 4vw, 40px);
+      align-items: start;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      font-size: clamp(1rem, 1.8vw, 1.5rem);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6c7d5b;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: #2c3826;
+    }
+
+    .eyebrow,
+    h1 {
+      grid-column: 1 / -1;
+    }
+
+    
+
+    
+
+    section {
+      margin-top: 0;
+      padding-top: clamp(16px, 2vw, 24px);
+      border-top: 4px solid #c6d7b2;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: clamp(1rem, 1.2vw, 1.25rem);
+      line-height: 1.2;
+      color: #2f3b27;
+      white-space: nowrap;
+    }
+
+    p,
+    li {
+      margin: 0;
+      font-size: clamp(1.1rem, 1.9vw, 1.6rem);
+      line-height: 1.5;
+      color: #2e2e26;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1em;
+    }
+
+    li + li {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">자기소개</p>
+    <h1>이서윤</h1>
+
+    
+    <section>
+      <h2>소개</h2>
+      <ul>
+        <li>Android 앱개발자로 1년 반 근무</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>주요 경험</h2>
+      <ul>
+        <li>교육 도메인에서 도서/영상/학습 활동 연계 앱 개발</li>
+        <li>현재 서브컬처 탐색 관련 사이드 프로젝트로 진행 중 (앱 개발 담당 및 운영)</li>
+        <li>사이드 프로젝트를 진행하면서 정책 정리/결정 챗봇 개발</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>AI에게 맡기고 싶은 일</h2>
+      <ul>
+        <li>자동 주식 거래 앱 (이걸로 난 부자가 된다)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>만들고 싶은 앱</h2>
+      <ul>
+        <li>시장 데이터 분석, 사용자 투자 전략에 따라 토스 Open API를 이용해 자동으로 거래하는 앱</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
