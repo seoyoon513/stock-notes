@@ -9,100 +9,130 @@
       box-sizing: border-box;
     }
 
+    html {
+      background: #0e1116;
+    }
+
     body {
       margin: 0;
       min-height: 100vh;
       background:
-        radial-gradient(circle at 15% 18%, rgba(255, 183, 197, 0.55), transparent 45%),
-        radial-gradient(circle at 85% 12%, rgba(168, 216, 190, 0.65), transparent 45%),
-        radial-gradient(circle at 50% 112%, rgba(255, 224, 130, 0.6), transparent 55%),
-        linear-gradient(160deg, #fff6e8 0%, #eaf4e6 55%, #dfeef2 100%);
-      background-attachment: fixed;
-      color: #2b2b24;
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
-                   "Malgun Gothic", "Noto Sans KR", sans-serif;
-      line-height: 1.5;
+        repeating-linear-gradient(
+          180deg,
+          #0e1116 0,
+          #0e1116 2px,
+          #11161d 2px,
+          #11161d 4px
+        );
+      color: #ece7db;
+      font-family: "Nanum Myeongjo", "Noto Serif KR", Georgia, "Times New Roman", serif;
+      font-size: 17px;
+      line-height: 1.75;
+      letter-spacing: 0.01em;
     }
 
     main {
-      max-width: 1180px;
+      width: min(760px, 92vw);
       margin: 0 auto;
-      padding: clamp(32px, 5vw, 72px) clamp(24px, 5vw, 64px);
-      background: #fffdf7;
-      border: 3px solid #ffffff;
-      border-radius: 40px;
-      box-shadow: 0 24px 60px rgba(96, 110, 80, 0.18);
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      column-gap: clamp(12px, 2vw, 24px);
-      row-gap: clamp(24px, 4vw, 40px);
-      align-items: start;
+      padding: clamp(40px, 8vw, 96px) 0 clamp(64px, 10vw, 120px);
+    }
+
+    header {
+      margin: 0 0 clamp(40px, 7vw, 72px);
+      padding: 0 0 clamp(16px, 2vw, 24px);
+      border-bottom: 1px solid rgba(236, 231, 219, 0.28);
     }
 
     .eyebrow {
-      margin: 0 0 8px;
-      font-size: clamp(1rem, 1.8vw, 1.5rem);
+      margin: 0 0 18px;
+      font-family: "Nanum Gothic", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.34em;
       text-transform: uppercase;
-      color: #6c7d5b;
+      color: #a8b3a2;
     }
 
     h1 {
       margin: 0;
-      font-size: clamp(2.8rem, 6vw, 5rem);
-      line-height: 1.05;
-      letter-spacing: -0.02em;
-      color: #2c3826;
+      font-size: clamp(2.4rem, 9vw, 4.5rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      color: #f4f1e8;
     }
-
-    .eyebrow,
-    h1 {
-      grid-column: 1 / -1;
-    }
-
-    
-
-    
 
     section {
-      margin-top: 0;
-      padding-top: clamp(16px, 2vw, 24px);
-      border-top: 4px solid #c6d7b2;
+      margin: 0;
+      padding: clamp(22px, 3.5vw, 34px) 0 clamp(22px, 3.5vw, 34px) clamp(18px, 4vw, 44px);
+      border-top: 1px solid rgba(236, 231, 219, 0.22);
+    }
+
+    section:nth-of-type(even) {
+      margin-left: clamp(0px, 6vw, 72px);
     }
 
     h2 {
-      margin: 0 0 10px;
-      font-size: clamp(1rem, 1.2vw, 1.25rem);
-      line-height: 1.2;
-      color: #2f3b27;
-      white-space: nowrap;
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      margin: 0 0 14px;
+      font-family: "Nanum Gothic", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #c9b98a;
     }
 
-    p,
-    li {
-      margin: 0;
-      font-size: clamp(1.1rem, 1.9vw, 1.6rem);
-      line-height: 1.5;
-      color: #2e2e26;
+    h2::before {
+      content: "";
+      flex: 0 0 auto;
+      width: 26px;
+      height: 1px;
+      background: #c9b98a;
     }
 
     ul {
       margin: 0;
-      padding-left: 1em;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      margin: 0;
+      padding-left: 1.1em;
+      text-indent: -1.1em;
+      color: #ddd8cb;
     }
 
     li + li {
-      margin-top: 10px;
+      margin-top: 9px;
+    }
+
+    li::before {
+      content: "— ";
+      color: #8f9a8b;
+    }
+
+    @media (max-width: 520px) {
+      section:nth-of-type(even) {
+        margin-left: 0;
+      }
+
+      h1 {
+        font-size: clamp(2rem, 12vw, 3rem);
+      }
     }
   </style>
 </head>
 <body>
   <main>
-    <p class="eyebrow">자기소개</p>
-    <h1>이서윤</h1>
+    <header>
+      <p class="eyebrow">자기소개</p>
+      <h1>이서윤</h1>
+    </header>
 
-    
     <section>
       <h2>소개</h2>
       <ul>
